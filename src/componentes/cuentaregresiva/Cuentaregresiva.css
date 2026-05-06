@@ -1,0 +1,181 @@
+.cuenta15 {
+  position: relative;
+  width: 100%;
+  min-height: 80svh;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  padding: clamp(4rem, 8vw, 7rem) 1rem;
+  color: #2c1a0e;
+  text-align: center;
+  background:
+    radial-gradient(circle at 8% 12%, rgba(196, 155, 110, 0.14), transparent 30%),
+    radial-gradient(circle at 92% 85%, rgba(210, 148, 115, 0.12), transparent 30%),
+    linear-gradient(180deg, #fdf8f3 0%, #f5ede0 52%, #fdf8f3 100%);
+}
+
+.cuenta15__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(160, 110, 70, 0.2) 1px, transparent 1px),
+    radial-gradient(circle, rgba(196, 145, 90, 0.16) 1px, transparent 1px),
+    radial-gradient(circle, rgba(140, 90, 50, 0.12) 1.5px, transparent 1.5px);
+  background-size: 56px 56px, 92px 92px, 140px 140px;
+  background-position: 0 0, 28px 38px, 70px 20px;
+  opacity: 0.22;
+}
+
+.cuenta15__glow {
+  position: absolute;
+  width: 32rem;
+  height: 32rem;
+  border-radius: 50%;
+  filter: blur(5rem);
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.cuenta15__glow--left {
+  left: -10rem;
+  bottom: -8rem;
+  background: #e8cfa8;
+}
+
+.cuenta15__glow--right {
+  right: -10rem;
+  top: -8rem;
+  background: #f0d8c0;
+}
+
+.cuenta15__contenido {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 68rem);
+  padding: clamp(2.2rem, 5vw, 4rem);
+  border: 1px solid rgba(180, 140, 100, 0.18);
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 1rem 3rem rgba(60, 30, 10, 0.08),
+    inset 0 0 2rem rgba(196, 155, 110, 0.04);
+}
+
+.cuenta15__titulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.2rem, 5vw, 4rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 clamp(2rem, 5vw, 3rem);
+  color: #2c1a0e;
+}
+
+.cuenta15__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+  justify-items: center;
+}
+
+.cuenta15__item {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+}
+
+.cuenta15__circulo {
+  width: clamp(6rem, 13vw, 9rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 0.15rem solid rgba(196, 133, 90, 0.7);
+  display: grid;
+  place-items: center;
+  position: relative;
+  background:
+    radial-gradient(circle, rgba(196, 133, 90, 0.08), transparent 58%),
+    rgba(245, 235, 225, 0.5);
+  box-shadow:
+    0 0 1.2rem rgba(196, 133, 90, 0.15),
+    inset 0 0 1rem rgba(255, 255, 255, 0.6);
+}
+
+.cuenta15__circulo span {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.1rem, 5vw, 3.6rem);
+  color: #2c1a0e;
+  line-height: 1;
+}
+
+.cuenta15__circulo i {
+  position: absolute;
+  bottom: 28%;
+  width: 38%;
+  height: 0.1rem;
+  background: linear-gradient(90deg, transparent, #c4855a, transparent);
+  box-shadow: 0 0 0.5rem rgba(196, 133, 90, 0.5);
+}
+
+.cuenta15__item p {
+  margin: 0.9rem 0 0;
+  font-size: clamp(0.75rem, 1.4vw, 1rem);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #5c3d26;
+}
+
+.cuenta15__frase {
+  margin: clamp(2.2rem, 5vw, 3rem) auto 0;
+  max-width: 46rem;
+  font-size: clamp(0.95rem, 1.8vw, 1.3rem);
+  line-height: 1.6;
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+  color: #4a2e18;
+}
+
+.cuenta15__corazon {
+  margin-top: 1.4rem;
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  color: #c4855a;
+  line-height: 1;
+}
+
+@media (max-width: 768px) {
+  .cuenta15 {
+    min-height: auto;
+    padding: 3rem 1rem;
+  }
+
+  .cuenta15__contenido {
+    width: 100%;
+    padding: 2.3rem 1rem;
+  }
+
+  .cuenta15__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.8rem 0.8rem;
+  }
+
+  .cuenta15__circulo {
+    width: clamp(6.3rem, 34vw, 8rem);
+  }
+
+  .cuenta15__circulo span {
+    font-size: clamp(2.1rem, 9vw, 3rem);
+  }
+
+  .cuenta15__item p {
+    font-size: 0.78rem;
+    letter-spacing: 0.1em;
+  }
+
+  .cuenta15__frase {
+    max-width: 18rem;
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+}

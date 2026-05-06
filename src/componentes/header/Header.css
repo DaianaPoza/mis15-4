@@ -1,0 +1,137 @@
+.header {
+  width: 100%;
+  min-height: 100svh;
+  background: #f5e8d8;
+  overflow: hidden;
+}
+
+.header__card {
+  position: relative;
+  width: 100%;
+  min-height: 100svh;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+.header__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(28, 12, 4, 0.0) 0%,
+    rgba(28, 12, 4, 0.12) 42%,
+    rgba(28, 12, 4, 0.65) 100%
+  );
+  z-index: 1;
+}
+
+.header__contenido {
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 9%;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.header__subtitulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2.2rem, 4vw, 4.2rem);
+  font-style: italic;
+  color: #f8ede0;
+  margin: 0 0 0.2rem;
+}
+
+.header__titulo {
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(5rem, 8vw, 9rem);
+  font-weight: 400;
+  line-height: 0.85;
+  margin: 0;
+  color: #f0d090;
+  text-shadow: 0 0 18px rgba(220, 175, 90, 0.55);
+}
+
+.header__frase {
+  margin-top: clamp(2rem, 4vw, 3rem);
+  font-size: clamp(0.9rem, 1.4vw, 1.2rem);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  line-height: 1.8;
+  text-transform: uppercase;
+  color: #fdf4e8;
+}
+
+.header__corazon {
+  display: block;
+  margin-top: 1.5rem;
+  font-size: clamp(2.3rem, 6vw, 3.2rem);
+  color: #f0d090;
+}
+
+.header__musicBtn {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  z-index: 3;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  border: 1px solid rgba(240, 208, 144, 0.55);
+  background: rgba(28, 12, 4, 0.35);
+  color: #f0d090;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  backdrop-filter: blur(6px);
+  box-shadow:
+    0 0 10px rgba(220, 175, 90, 0.35),
+    inset 0 0 8px rgba(240, 208, 144, 0.1);
+  transition: all 0.25s ease;
+}
+
+.header__musicBtn:hover {
+  transform: scale(1.1);
+  box-shadow:
+    0 0 16px rgba(220, 175, 90, 0.6),
+    inset 0 0 12px rgba(240, 208, 144, 0.15);
+}
+
+.header__musicBtn svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+/* estado inicial */
+.header__contenido > * {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: headerFadeUp 0.8s ease forwards;
+}
+
+/* delays sutiles para efecto escalonado */
+.header__subtitulo {
+  animation-delay: 0.2s;
+}
+
+.header__titulo {
+  animation-delay: 0.4s;
+}
+
+.header__frase {
+  animation-delay: 0.6s;
+}
+
+.header__corazon {
+  animation-delay: 0.8s;
+}
+
+/* animación */
+@keyframes headerFadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

@@ -1,0 +1,162 @@
+.confirmacion15 {
+  position: relative;
+  width: 100%;
+  padding: clamp(4rem, 8vw, 7rem) 1rem;
+  overflow: hidden;
+  text-align: center;
+  color: #2c1a0e;
+
+  background:
+    radial-gradient(circle at 8% 20%, rgba(196, 155, 110, 0.14), transparent 32%),
+    radial-gradient(circle at 92% 85%, rgba(210, 148, 115, 0.1), transparent 32%),
+    linear-gradient(180deg, #fdf8f3 0%, #f5ede0 50%, #fdf8f3 100%);
+}
+
+.confirmacion15__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(160, 110, 70, 0.18) 1px, transparent 1px),
+    radial-gradient(circle, rgba(196, 145, 90, 0.14) 1px, transparent 1px);
+  background-size: 60px 60px, 100px 100px;
+  opacity: 0.2;
+}
+
+.confirmacion15__glow {
+  position: absolute;
+  width: 30rem;
+  height: 30rem;
+  border-radius: 50%;
+  filter: blur(5rem);
+  opacity: 0.18;
+}
+
+.confirmacion15__glow--left {
+  left: -10rem;
+  top: -6rem;
+  background: #e8cfa8;
+}
+
+.confirmacion15__glow--right {
+  right: -10rem;
+  bottom: -6rem;
+  background: #f0d8c0;
+}
+
+.confirmacion15__contenido {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 58rem);
+  margin-inline: auto;
+  padding: clamp(2.3rem, 5vw, 4.5rem);
+  border: 1px solid rgba(180, 140, 100, 0.18);
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 1rem 3rem rgba(60, 30, 10, 0.08),
+    inset 0 0 2rem rgba(196, 155, 110, 0.04);
+}
+
+.confirmacion15__titulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.7rem, 5vw, 3.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0;
+  color: #2c1a0e;
+}
+
+.confirmacion15__decorador {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+  margin: 1.2rem 0 2rem;
+  color: #c4855a;
+}
+
+.confirmacion15__decorador span {
+  width: 4rem;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #c4855a, transparent);
+}
+
+.confirmacion15__decorador small {
+  font-size: 1.5rem;
+}
+
+.confirmacion15__texto {
+  margin: 0 auto 2rem;
+  font-size: clamp(1rem, 2vw, 1.35rem);
+  line-height: 1.7;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  color: #4a2e18;
+}
+
+.confirmacion15__icono {
+  width: clamp(6rem, 15vw, 9rem);
+  aspect-ratio: 1;
+  margin: 0 auto 2rem;
+  display: grid;
+  place-items: center;
+}
+
+.confirmacion15__iconoSvg {
+  font-size: clamp(4.5rem, 10vw, 7rem);
+  color: #c4855a;
+  filter:
+    drop-shadow(0 0 0.5rem rgba(196, 133, 90, 0.35))
+    drop-shadow(0 0 1.2rem rgba(196, 133, 90, 0.15));
+}
+
+.confirmacion15__boton {
+  display: inline-block;
+  text-decoration: none;
+  border-radius: 0.9rem;
+  padding: 1rem 2rem;
+  background: linear-gradient(135deg, #b8703e, #c4855a);
+  color: #fff;
+  font-size: clamp(0.9rem, 1.6vw, 1.1rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  box-shadow:
+    0 0.6rem 1.8rem rgba(180, 110, 60, 0.25),
+    inset 0 0 0.5rem rgba(255, 255, 255, 0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.confirmacion15__boton:hover {
+  color: #fff;
+  transform: translateY(-3px);
+  box-shadow:
+    0 1rem 2.2rem rgba(180, 110, 60, 0.35),
+    inset 0 0 0.5rem rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 768px) {
+  .confirmacion15 {
+    padding: 3rem 1rem;
+  }
+
+  .confirmacion15__contenido {
+    padding: 2.3rem 1rem;
+  }
+
+  .confirmacion15__titulo {
+    font-size: clamp(1.5rem, 8vw, 2.4rem);
+  }
+
+  .confirmacion15__texto {
+    font-size: 0.85rem;
+    letter-spacing: 0.1em;
+  }
+
+  .confirmacion15__boton {
+    width: 100%;
+    max-width: 19rem;
+    padding: 0.95rem 1rem;
+  }
+}

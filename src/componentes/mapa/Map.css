@@ -1,0 +1,137 @@
+.map15 {
+  position: relative;
+  width: 100%;
+  padding: clamp(4rem, 8vw, 7rem) 1rem;
+  overflow: hidden;
+  text-align: center;
+  color: #2c1a0e;
+
+  background:
+    radial-gradient(circle at 8% 15%, rgba(196, 155, 110, 0.13), transparent 30%),
+    radial-gradient(circle at 92% 85%, rgba(210, 148, 115, 0.1), transparent 32%),
+    linear-gradient(180deg, #fdf8f3 0%, #f5ede0 50%, #fdf8f3 100%);
+}
+
+.map15__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(160, 110, 70, 0.18) 1px, transparent 1px),
+    radial-gradient(circle, rgba(196, 145, 90, 0.14) 1px, transparent 1px);
+  background-size: 60px 60px, 100px 100px;
+  opacity: 0.2;
+}
+
+.map15__glow {
+  position: absolute;
+  width: 30rem;
+  height: 30rem;
+  border-radius: 50%;
+  filter: blur(5rem);
+  opacity: 0.18;
+}
+
+.map15__glow--left {
+  left: -10rem;
+  top: -6rem;
+  background: #e8cfa8;
+}
+
+.map15__glow--right {
+  right: -10rem;
+  bottom: -6rem;
+  background: #f0d8c0;
+}
+
+.map15__contenido {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 65rem);
+  margin-inline: auto;
+  padding: clamp(2rem, 5vw, 4rem);
+  border: 1px solid rgba(180, 140, 100, 0.18);
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 1rem 3rem rgba(60, 30, 10, 0.08),
+    inset 0 0 2rem rgba(196, 155, 110, 0.04);
+}
+
+.map15__titulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 1rem;
+  color: #2c1a0e;
+}
+
+.map15__decorador {
+  color: #c4855a;
+  margin-bottom: 2.5rem;
+  font-size: 1.5rem;
+}
+
+.map15__iframeBox {
+  width: min(100%, 50rem);
+  height: clamp(14rem, 35vw, 24rem);
+  margin: 0 auto 2rem;
+  overflow: hidden;
+  border: 1.5px solid rgba(180, 140, 100, 0.35);
+  border-radius: 1.4rem;
+  box-shadow:
+    0 0 1rem rgba(160, 110, 70, 0.1),
+    0 1rem 2.5rem rgba(60, 30, 10, 0.1);
+}
+
+.map15__iframeBox iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  filter: sepia(0.25) saturate(0.85);
+}
+
+.map15__boton {
+  display: inline-block;
+  text-decoration: none;
+  padding: 0.95rem 2rem;
+  border-radius: 0.8rem;
+  background: linear-gradient(135deg, #b8703e, #c4855a);
+  color: #fff;
+  font-size: clamp(0.95rem, 1.6vw, 1.1rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  box-shadow:
+    0 0.6rem 1.8rem rgba(180, 110, 60, 0.25),
+    inset 0 0 0.5rem rgba(255, 255, 255, 0.2);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.map15__boton:hover {
+  transform: translateY(-3px);
+  box-shadow:
+    0 1rem 2.2rem rgba(180, 110, 60, 0.35),
+    inset 0 0 0.5rem rgba(255, 255, 255, 0.25);
+}
+
+@media (max-width: 768px) {
+  .map15 {
+    padding: 3rem 1rem;
+  }
+
+  .map15__contenido {
+    padding: 2.3rem 1rem;
+  }
+
+  .map15__iframeBox {
+    height: 15rem;
+    border-radius: 1rem;
+  }
+
+  .map15__boton {
+    width: 100%;
+    max-width: 18rem;
+    padding: 0.9rem 1rem;
+  }
+}

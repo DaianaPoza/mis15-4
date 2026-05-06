@@ -1,0 +1,175 @@
+.regalo15 {
+  position: relative;
+  width: 100%;
+  padding: clamp(4rem, 8vw, 7rem) 1rem;
+  overflow: hidden;
+  text-align: center;
+  color: #2c1a0e;
+
+  background:
+    radial-gradient(circle at 8% 20%, rgba(196, 155, 110, 0.14), transparent 32%),
+    radial-gradient(circle at 92% 85%, rgba(210, 148, 115, 0.1), transparent 32%),
+    linear-gradient(180deg, #fdf8f3 0%, #f5ede0 50%, #fdf8f3 100%);
+}
+
+.regalo15__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(160, 110, 70, 0.18) 1px, transparent 1px),
+    radial-gradient(circle, rgba(196, 145, 90, 0.14) 1px, transparent 1px);
+  background-size: 60px 60px, 100px 100px;
+  opacity: 0.2;
+}
+
+.regalo15__glow {
+  position: absolute;
+  width: 30rem;
+  height: 30rem;
+  border-radius: 50%;
+  filter: blur(5rem);
+  opacity: 0.18;
+}
+
+.regalo15__glow--left {
+  left: -10rem;
+  top: -6rem;
+  background: #e8cfa8;
+}
+
+.regalo15__glow--right {
+  right: -10rem;
+  bottom: -6rem;
+  background: #f0d8c0;
+}
+
+.regalo15__contenido {
+  position: relative;
+  z-index: 2;
+  width: min(100%, 58rem);
+  margin-inline: auto;
+  padding: clamp(2.3rem, 5vw, 4.5rem);
+  border: 1px solid rgba(180, 140, 100, 0.18);
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 1rem 3rem rgba(60, 30, 10, 0.08),
+    inset 0 0 2rem rgba(196, 155, 110, 0.04);
+}
+
+.regalo15__titulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 1rem;
+  color: #2c1a0e;
+}
+
+.regalo15__decorador {
+  color: #c4855a;
+  margin-bottom: 2rem;
+  font-size: 1.5rem;
+}
+
+.regalo15__texto {
+  font-size: clamp(1.2rem, 2.2vw, 1.6rem);
+  text-transform: uppercase;
+  letter-spacing: 0.13em;
+  line-height: 1.8;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #4a2e18;
+}
+
+.regalo15__icono {
+  width: clamp(7rem, 18vw, 11rem);
+  aspect-ratio: 1;
+  margin: 0 auto 2rem;
+  border-radius: 50%;
+  border: 0.15rem solid rgba(196, 133, 90, 0.6);
+  display: grid;
+  place-items: center;
+  font-size: clamp(3.5rem, 8vw, 5rem);
+  background:
+    radial-gradient(circle, rgba(196, 133, 90, 0.08), transparent 58%),
+    rgba(245, 235, 225, 0.5);
+  box-shadow: 0 0 1.2rem rgba(196, 133, 90, 0.12);
+}
+
+.regalo15__boton,
+.regalo15__copiar {
+  border: none;
+  border-radius: 0.8rem;
+  padding: 0.95rem 2rem;
+  background: linear-gradient(135deg, #b8703e, #c4855a);
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  cursor: pointer;
+  box-shadow: 0 0.5rem 1.5rem rgba(180, 110, 60, 0.22);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.regalo15__boton:hover,
+.regalo15__copiar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.8rem 2rem rgba(180, 110, 60, 0.32);
+}
+
+.regalo15__datos {
+  margin: 2rem auto 0;
+  padding: 1.5rem;
+  max-width: 26rem;
+  border: 1px solid rgba(180, 140, 100, 0.22);
+  border-radius: 1rem;
+  background: rgba(245, 235, 220, 0.5);
+}
+
+.regalo15__datos p {
+  margin: 0 0 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #5c3d26;
+}
+
+.regalo15__datos strong {
+  display: block;
+  margin-bottom: 1rem;
+  color: #b8703e;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .regalo15 {
+    padding: 3rem 1rem;
+  }
+
+  .regalo15__contenido {
+    padding: 2.3rem 1rem;
+  }
+
+  .regalo15__texto {
+    letter-spacing: 0.1em;
+  }
+
+  .regalo15__boton,
+  .regalo15__copiar {
+    width: 100%;
+    max-width: 18rem;
+  }
+}
+
+.regalo15__copiar--ok {
+  background: linear-gradient(135deg, #c4855a, #d4a07a);
+  box-shadow:
+    0 0 1rem rgba(196, 133, 90, 0.4),
+    inset 0 0 0.5rem rgba(255, 255, 255, 0.2);
+}
+
+.regalo15__iconoSvg {
+  font-size: clamp(3.5rem, 8vw, 5rem);
+  color: #c4855a;
+  filter: drop-shadow(0 0 8px rgba(196, 133, 90, 0.3));
+}

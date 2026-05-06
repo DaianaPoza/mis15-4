@@ -1,0 +1,120 @@
+.carrusel15 {
+  position: relative;
+  width: 100%;
+  padding: clamp(2rem, 4vw, 4rem) 0.5rem;
+  overflow: hidden;
+  text-align: center;
+  color: #2c1a0e;
+
+  background:
+    radial-gradient(circle at 10% 15%, rgba(196, 155, 110, 0.14), transparent 35%),
+    radial-gradient(circle at 92% 85%, rgba(210, 148, 115, 0.1), transparent 35%),
+    linear-gradient(180deg, #fdf8f3 0%, #f5ede0 50%, #fdf8f3 100%);
+}
+
+.carrusel15__stars {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle, rgba(160, 110, 70, 0.18) 1px, transparent 1px),
+    radial-gradient(circle, rgba(196, 145, 90, 0.14) 1px, transparent 1px);
+  background-size: 60px 60px, 100px 100px;
+  opacity: 0.2;
+}
+
+.carrusel15__glow {
+  position: absolute;
+  width: 30rem;
+  height: 30rem;
+  border-radius: 50%;
+  filter: blur(5rem);
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.carrusel15__glow--left {
+  left: -10rem;
+  top: -6rem;
+  background: #e8cfa8;
+}
+
+.carrusel15__glow--right {
+  right: -10rem;
+  bottom: -6rem;
+  background: #f0d8c0;
+}
+
+.carrusel15__contenido {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-inline: auto;
+  padding: 0;
+  border: 1px solid rgba(180, 140, 100, 0.18);
+  border-radius: clamp(1.5rem, 4vw, 3rem);
+  background: rgba(255, 255, 255, 0.55);
+  box-shadow:
+    0 1rem 3rem rgba(60, 30, 10, 0.08),
+    inset 0 0 2rem rgba(196, 155, 110, 0.04);
+}
+
+.carrusel15__titulo {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 1rem;
+  color: #2c1a0e;
+}
+
+.carrusel15__decorador {
+  color: #c4855a;
+  margin-bottom: 2.5rem;
+  font-size: 1.5rem;
+}
+
+.carrusel15__carousel {
+  width: 100%;
+  margin-inline: auto;
+  border-radius: 0;
+  overflow: hidden;
+  border: 1px solid rgba(180, 140, 100, 0.25);
+  box-shadow:
+    0 0 1.5rem rgba(160, 110, 70, 0.1),
+    0 1.5rem 3rem rgba(60, 30, 10, 0.12);
+}
+
+.carrusel15__img {
+  width: 100%;
+  height: clamp(28rem, 65vw, 40rem);
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.carrusel15 .carousel-control-prev-icon,
+.carrusel15 .carousel-control-next-icon {
+  filter: drop-shadow(0 0 0.5rem rgba(100, 60, 20, 0.7));
+}
+
+.carrusel15 .carousel-indicators [data-bs-target] {
+  background-color: #c4855a;
+}
+
+@media (max-width: 768px) {
+  .carrusel15 {
+    padding: 3rem 1rem;
+  }
+
+  .carrusel15__contenido {
+    padding: 2.3rem 1rem;
+  }
+
+  .carrusel15__carousel {
+    border-radius: 1rem;
+  }
+
+  .carrusel15__img {
+    height: 26rem;
+  }
+}
